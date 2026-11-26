@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-label="Amir Moeen Rahmani - Lead Backend and DevOps Engineer">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="52%" stop-color="#172554"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="glowGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#60a5fa" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#93c5fd" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+    <clipPath id="rounded">
+      <rect width="1200" height="240" rx="16" ry="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#rounded)">
+    <!-- Base gradient -->
+    <rect width="1200" height="240" fill="url(#bgGrad)"/>
+    <!-- Subtle engineering grid -->
+    <rect width="1200" height="240" fill="url(#grid)"/>
+
+    <!-- Ambient glow orbs -->
+    <circle cx="160" cy="40" r="180" fill="#3b82f6" fill-opacity="0.14"/>
+    <circle cx="1060" cy="195" r="210" fill="#0ea5e9" fill-opacity="0.16"/>
+
+    <!-- Subtle layered waves at bottom -->
+    <path d="M0,192 C240,152 440,228 720,186 C940,154 1080,178 1200,162 L1200,240 L0,240 Z" fill="#0f172a" fill-opacity="0.35"/>
+    <path d="M0,210 C300,178 540,236 860,202 C1040,182 1130,196 1200,188 L1200,240 L0,240 Z" fill="#020617" fill-opacity="0.45"/>
+
+    <!-- Accent top hairline -->
+    <rect x="340" y="34" width="520" height="2" fill="url(#glowGrad)"/>
+
+    <!-- Main Name -->
+    <text x="600" y="108" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="0.5">
+      Amir Moeen Rahmani
+    </text>
+
+    <!-- Subtitle -->
+    <text x="600" y="150" text-anchor="middle" fill="#bfdbfe" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-size="20" font-weight="500" letter-spacing="0.6">
+      Lead Backend &amp; DevOps Engineer  |  Node.js, TypeScript &amp; Kubernetes
+    </text>
+
+    <!-- Bottom pill tag -->
+    <rect x="435" y="170" width="330" height="30" rx="15" fill="#0f172a" fill-opacity="0.55" stroke="#60a5fa" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="600" y="190" text-anchor="middle" fill="#e0f2fe" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600">
+      30M+ Users  |  99.9% Uptime  |  60% Cost Cut
+    </text>
+  </g>
+</svg>
