@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:2563eb&height=200&section=header&text=Amir%20Moeen%20Rahmani&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Lead%20Backend%20%26%20DevOps%20Engineer%20%7C%20Node.js%2C%20TypeScript%20%26%20Kubernetes&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="Amir Moeen Rahmani Banner" />
+<img src="./banner.svg" width="100%" alt="Amir Moeen Rahmani - Lead Backend and DevOps Engineer" />
 
 <a href="https://www.linkedin.com/in/mrsinarj">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=900&color=3B82F6&center=true&vCenter=true&width=720&lines=30M%2B+Users+%26+43k%2B+Peak+CCU+at+99.9%25+Uptime+(Mafioso);60%25+Cloud+Cost+Cut+%7C+Kubernetes+320+to+176+Threads;Zero-Downtime+Live+MongoDB+v4.4+to+v8.0+Cluster+Upgrade;Creator+of+Blink+(blinkapp.ir)+%7C+Relocating+to+Turkiye+(UTC%2B3)" alt="Typing SVG" />
@@ -132,7 +132,3 @@ flowchart LR
 * **Location:** Relocating to **Turkiye** (requires **Calisma Izni / Work Permit** support for local roles; available for **Remote B2B, EOR, or Contractor** roles in **UTC+3 / EMEA**).
 * **Languages:** English (C1, Fluent) | Persian (Native) | Turkish (A2) | German (A2)
 * **Contact:** [MrSinaRJ@gmail.com](mailto:MrSinaRJ@gmail.com) | [linkedin.com/in/mrsinarj](https://www.linkedin.com/in/mrsinarj) | [blinkapp.ir](https://blinkapp.ir)
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,50:1e3a8a,100:0f172a&height=100&section=footer" width="100%" alt="Footer Wave" />
-</div>
